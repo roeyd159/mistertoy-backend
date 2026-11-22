@@ -1,0 +1,99 @@
+[
+    {
+        "_id": "t101",
+        "name": "Lego Batman",
+        "price": 134,
+        "labels": [
+            "Box game",
+            "Baby",
+            "Doll",
+            "Puzzle"
+        ],
+        "inStock": true,
+        "createdAt": 1795300000000,
+        "imgUrl": "/assets/img/lego.png"
+    },
+    {
+        "_id": "t102",
+        "name": "Lego",
+        "price": 125,
+        "labels": [
+            "Box game",
+            "Baby"
+        ],
+        "inStock": true,
+        "createdAt": 1795300000000,
+        "imgUrl": "/assets/img/lego.png"
+    },
+    {
+        "_id": "t103",
+        "name": "Barbie",
+        "price": 150,
+        "labels": [
+            "Box game",
+            "Art"
+        ],
+        "inStock": true,
+        "createdAt": 1795300000000,
+        "imgUrl": "/assets/img/barbie.png"
+    },
+    {
+        "_id": "t104",
+        "name": "Barbie",
+        "price": 100,
+        "labels": [
+            "On wheels",
+            "Art"
+        ],
+        "inStock": true,
+        "createdAt": 1795300000000,
+        "imgUrl": "/assets/img/barbie.png"
+    },
+    {
+        "_id": "t106",
+        "name": "Lego",
+        "price": 250,
+        "labels": [
+            "Box game",
+            "Art"
+        ],
+        "inStock": true,
+        "createdAt": 1795400000000,
+        "imgUrl": "/assets/img/lego.png"
+    },
+    {
+        "name": "King Julian",
+        "price": 157,
+        "labels": [
+            "Art"
+        ],
+        "inStock": true,
+        "imgUrl": "/assets/img/lego.png",
+        "_id": "iPQHG9",
+        "createdAt": 1795366747718
+    },
+    {
+        "name": "King Julian",
+        "price": 132,
+        "labels": [
+            "Art"
+        ],
+        "inStock": true,
+        "imgUrl": "/assets/img/lego.png",
+        "_id": "6HPmBy",
+        "createdAt": 1795366892965
+    },
+    {
+        "name": "Gerald of River",
+        "price": 145,
+        "labels": [
+            "Puzzle",
+            "Outdoor",
+            "Battery Powered"
+        ],
+        "inStock": true,
+        "imgUrl": "",
+        "_id": "nJZUF1",
+        "createdAt": 1795373594859
+    }
+]
