@@ -11,7 +11,7 @@
         ],
         "inStock": true,
         "createdAt": 1795300000000,
-        "imgUrl": "/assets/img/lego.png"
+        "imgUrl": "/assets/lego.png"
     },
     {
         "_id": "t102",
@@ -23,7 +23,7 @@
         ],
         "inStock": true,
         "createdAt": 1795300000000,
-        "imgUrl": "/assets/img/lego.png"
+        "imgUrl": "/assets/lego.png"
     },
     {
         "_id": "t103",
@@ -35,7 +35,7 @@
         ],
         "inStock": true,
         "createdAt": 1795300000000,
-        "imgUrl": "/assets/img/barbie.png"
+        "imgUrl": "/assets/barbie.png"
     },
     {
         "_id": "t104",
@@ -47,7 +47,7 @@
         ],
         "inStock": true,
         "createdAt": 1795300000000,
-        "imgUrl": "/assets/img/barbie.png"
+        "imgUrl": "/assets/barbie.png"
     },
     {
         "_id": "t106",
@@ -59,7 +59,7 @@
         ],
         "inStock": true,
         "createdAt": 1795400000000,
-        "imgUrl": "/assets/img/lego.png"
+        "imgUrl": "/assets/lego.png"
     },
     {
         "name": "King Julian",
@@ -68,7 +68,7 @@
             "Art"
         ],
         "inStock": true,
-        "imgUrl": "/assets/img/lego.png",
+        "imgUrl": "/assets/barbie.png",
         "_id": "iPQHG9",
         "createdAt": 1795366747718
     },
@@ -79,7 +79,7 @@
             "Art"
         ],
         "inStock": true,
-        "imgUrl": "/assets/img/lego.png",
+        "imgUrl": "/assets/superman.png",
         "_id": "6HPmBy",
         "createdAt": 1795366892965
     },
@@ -92,7 +92,7 @@
             "Battery Powered"
         ],
         "inStock": true,
-        "imgUrl": "",
+        "imgUrl": "/assets/ken.png",
         "_id": "nJZUF1",
         "createdAt": 1795373594859
     }
