@@ -1,25 +1,26 @@
 [
     {
         "_id": "t101",
-        "name": "Lego Batman",
+        "name": "OSHEM",
         "price": 134,
         "labels": [
             "Box game",
             "Baby",
             "Doll",
-            "Puzzle"
+            "Puzzle",
+            "Outdoor"
         ],
-        "inStock": true,
+        "inStock": false,
         "createdAt": 1795300000000,
         "imgUrl": "/assets/lego.png"
     },
     {
         "_id": "t102",
-        "name": "Lego",
+        "name": "Lego Men",
         "price": 125,
         "labels": [
-            "Box game",
-            "Baby"
+            "Battery Powered",
+            "Art"
         ],
         "inStock": true,
         "createdAt": 1795300000000,
@@ -57,7 +58,7 @@
             "Box game",
             "Art"
         ],
-        "inStock": true,
+        "inStock": false,
         "createdAt": 1795400000000,
         "imgUrl": "/assets/lego.png"
     },
@@ -73,17 +74,6 @@
         "createdAt": 1795366747718
     },
     {
-        "name": "King Julian",
-        "price": 132,
-        "labels": [
-            "Art"
-        ],
-        "inStock": true,
-        "imgUrl": "/assets/superman.png",
-        "_id": "6HPmBy",
-        "createdAt": 1795366892965
-    },
-    {
         "name": "Gerald of River",
         "price": 145,
         "labels": [
@@ -95,5 +85,41 @@
         "imgUrl": "/assets/ken.png",
         "_id": "nJZUF1",
         "createdAt": 1795373594859
+    },
+    {
+        "name": "Ted",
+        "price": 265,
+        "labels": [
+            "Box game",
+            "Doll",
+            "Outdoor",
+            "Baby"
+        ],
+        "inStock": true,
+        "imgUrl": "/assets/placeHolder.png",
+        "_id": "kxQ3sq",
+        "createdAt": 1795871440981
+    },
+    {
+        "name": "Toy",
+        "price": 100,
+        "labels": [
+            "Outdoor"
+        ],
+        "inStock": true,
+        "imgUrl": "/assets/placeHolder.png",
+        "_id": "xrEBgn",
+        "createdAt": 1795871647354
+    },
+    {
+        "name": "Ronnie",
+        "price": 100,
+        "labels": [
+            "Box game"
+        ],
+        "inStock": false,
+        "imgUrl": "/assets/placeHolder.png",
+        "_id": "3mnC8i",
+        "createdAt": 1795871834387
     }
 ]

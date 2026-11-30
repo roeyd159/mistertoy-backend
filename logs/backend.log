@@ -1,0 +1,3 @@
+30.11.2026, 18:53:24 - ERROR - cannot update toy | BSONError: hex string must be 24 characters 
+30.11.2026, 18:53:24 - ERROR - cant update toy | BSONError: hex string must be 24 characters 
+30.11.2026, 18:53:53 - ERROR - cant update toy | TypeError: Cannot read properties of undefined (reading 'name') 
