@@ -1,3 +1,20 @@
 30.11.2026, 18:53:24 - ERROR - cannot update toy | BSONError: hex string must be 24 characters 
 30.11.2026, 18:53:24 - ERROR - cant update toy | BSONError: hex string must be 24 characters 
 30.11.2026, 18:53:53 - ERROR - cant update toy | TypeError: Cannot read properties of undefined (reading 'name') 
+1.12.2026, 17:59:23 - DEBUG - auth.service - signup with username: admin, fullname: Admin User 
+1.12.2026, 17:59:23 - DEBUG - auth.route - new account created: {"username":"admin","fullname":"Admin User","isAdmin":false,"_id":"6b0eeedb5b5f48a17391f283"} 
+1.12.2026, 17:59:23 - DEBUG - auth.service - login with username: admin 
+1.12.2026, 18:01:41 - DEBUG - auth.service - login with username: admin 
+1.12.2026, 18:01:41 - INFO - User login:  | {"_id":"6b0eeedb5b5f48a17391f283","username":"admin","fullname":"Admin User","isAdmin":false} 
+1.12.2026, 18:01:58 - DEBUG - auth.service - login with username: admin 
+1.12.2026, 18:01:58 - ERROR - Failed to Login Error: Invalid username or password 
+1.12.2026, 18:02:04 - DEBUG - auth.service - login with username: admin 
+1.12.2026, 18:02:04 - INFO - User login:  | {"_id":"6b0eeedb5b5f48a17391f283","username":"admin","fullname":"Admin User","isAdmin":false} 
+1.12.2026, 18:02:48 - DEBUG - auth.service - login with username: admin 
+1.12.2026, 18:02:49 - INFO - User login:  | {"_id":"6b0eeedb5b5f48a17391f283","username":"admin","fullname":"Admin User","isAdmin":true} 
+1.12.2026, 18:49:13 - DEBUG - auth.service - signup with username: Roey, fullname: Roey 
+1.12.2026, 18:49:13 - DEBUG - auth.route - new account created: {"username":"Roey","fullname":"Roey","isAdmin":false,"_id":"6b0efa89a829a45577eed843"} 
+1.12.2026, 18:49:13 - DEBUG - auth.service - login with username: Roey 
+1.12.2026, 18:49:43 - WARN - Roeyattempted to perform admin action 
+1.12.2026, 19:17:16 - DEBUG - auth.service - login with username: admin 
+1.12.2026, 19:17:16 - INFO - User login:  | {"_id":"6b0eeedb5b5f48a17391f283","username":"admin","fullname":"Admin User","isAdmin":true} 

@@ -1,6 +1,8 @@
 import express from 'express'
 import cors from 'cors'
+import cookieParser from 'cookie-parser';
 import { toyRoutes } from './api/toy/toy.routes.js'
+import { authRoutes } from './api/auth/auth.routes.js'
 
 
 const app = express()
@@ -16,13 +18,14 @@ const corsOptions = {
 app.use(cors(corsOptions))
 
 app.use(express.static('public'))
-// app.use(cookieParser())
+app.use(cookieParser())
 app.use(express.json())
 
 
 // routes
 
 app.use('/api/toy', toyRoutes)
+app.use('/api/auth', authRoutes)
 
 
 const PORT = process.env.PORT || 3030
