@@ -82,3 +82,20 @@ export async function updateToy(req, res) {
         res.status(500).send('Cant update toy')
     }
 }
+
+export async function onAddToyMsg(req, res) {
+    try {
+        const { toyId } = req.params
+        const msg = req.body
+        if (!msg.txt?.trim()) {
+            res.status(400).send('Invalid Msg')
+            return
+        }
+        const user = req.loggedinUser
+        const msgToAdd = await toyService.addToyMsg(toyId, msg, user)
+        res.json(msgToAdd)
+    } catch (err) {
+        logger.error('cant add msg', err)
+        res.status(500).send('Cant add msg')
+    }
+}

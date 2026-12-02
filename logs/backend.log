@@ -18,3 +18,25 @@
 1.12.2026, 18:49:43 - WARN - Roeyattempted to perform admin action 
 1.12.2026, 19:17:16 - DEBUG - auth.service - login with username: admin 
 1.12.2026, 19:17:16 - INFO - User login:  | {"_id":"6b0eeedb5b5f48a17391f283","username":"admin","fullname":"Admin User","isAdmin":true} 
+1.12.2026, 20:26:06 - DEBUG - auth.service - login with username: admin 
+1.12.2026, 20:26:06 - ERROR - Failed to Login Error: Invalid username or password 
+1.12.2026, 20:26:11 - DEBUG - auth.service - login with username: admin 
+1.12.2026, 20:26:11 - INFO - User login:  | {"_id":"6b0eeedb5b5f48a17391f283","username":"admin","fullname":"Admin User","isAdmin":true} 
+1.12.2026, 20:48:07 - DEBUG - auth.service - login with username: admin 
+1.12.2026, 20:48:07 - INFO - User login:  | {"_id":"6b0eeedb5b5f48a17391f283","username":"admin","fullname":"Admin User","isAdmin":true} 
+1.12.2026, 20:51:52 - DEBUG - auth.service - login with username: admin 
+1.12.2026, 20:51:53 - INFO - User login:  | {"_id":"6b0eeedb5b5f48a17391f283","username":"admin","fullname":"Admin User","isAdmin":true} 
+1.12.2026, 20:52:18 - DEBUG - auth.service - login with username: admin 
+1.12.2026, 20:52:18 - INFO - User login:  | {"_id":"6b0eeedb5b5f48a17391f283","username":"admin","fullname":"Admin User","isAdmin":true} 
+1.12.2026, 21:06:06 - DEBUG - auth.service - login with username: admin 
+1.12.2026, 21:06:06 - INFO - User login:  | {"_id":"6b0eeedb5b5f48a17391f283","username":"admin","fullname":"Admin User","isAdmin":true} 
+1.12.2026, 21:06:45 - DEBUG - auth.service - login with username: admin 
+1.12.2026, 21:06:46 - INFO - User login:  | {"_id":"6b0eeedb5b5f48a17391f283","username":"admin","fullname":"Admin User","isAdmin":true} 
+1.12.2026, 21:16:49 - DEBUG - auth.service - login with username: Roey 
+1.12.2026, 21:16:49 - INFO - User login:  | {"_id":"6b0efa89a829a45577eed843","username":"Roey","fullname":"Roey","isAdmin":false} 
+1.12.2026, 21:17:16 - DEBUG - auth.service - login with username: admin 
+1.12.2026, 21:17:16 - ERROR - Failed to Login Error: Invalid username or password 
+1.12.2026, 21:17:19 - DEBUG - auth.service - login with username: admin 
+1.12.2026, 21:17:19 - INFO - User login:  | {"_id":"6b0eeedb5b5f48a17391f283","username":"admin","fullname":"Admin User","isAdmin":true} 
+2.12.2026, 17:13:10 - DEBUG - auth.service - login with username: Roey 
+2.12.2026, 17:13:10 - INFO - User login:  | {"_id":"6b0efa89a829a45577eed843","username":"Roey","fullname":"Roey","isAdmin":false} 

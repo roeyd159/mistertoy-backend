@@ -4,6 +4,7 @@ import { ObjectId } from 'mongodb'
 import { dbService } from '../../services/db.service.js'
 import { logger } from '../../services/logger.service.js'
 import { utilService } from '../../services/util.service.js'
+import { error } from 'console'
 
 export const toyService = {
     query,
@@ -11,9 +12,8 @@ export const toyService = {
     remove,
     add,
     update,
+    addToyMsg,
 }
-
-
 
 async function query(filterBy = {}) {
     const criteria = {}
@@ -108,6 +108,29 @@ async function update(toy) {
         return toy
     } catch (err) {
         logger.error('cannot update toy', err)
+        throw err
+    }
+}
+
+async function addToyMsg(toyId, msg, user) {
+    try {
+        const collection = await dbService.getCollection('toy')
+        const msgToAdd = {
+            id: utilService.makeId(),
+            txt: msg.txt,
+            by: {
+                _id: user._id,
+                fullname: user.fullname
+            }
+        }
+        const { modifiedCount } = await collection.updateOne({ _id: ObjectId.createFromHexString(toyId) }, { $push: { msgs: msgToAdd } })
+        if (modifiedCount === 0) {
+            throw new Error(`Cannot add msg`)
+        }
+        return msgToAdd
+
+    } catch (err) {
+        logger.error('cant add msg')
         throw err
     }
 }
