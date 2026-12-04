@@ -3,6 +3,7 @@ import cors from 'cors'
 import cookieParser from 'cookie-parser';
 import { toyRoutes } from './api/toy/toy.routes.js'
 import { authRoutes } from './api/auth/auth.routes.js'
+import { reviewRoutes } from './api/review/review.routes.js';
 
 
 const app = express()
@@ -26,6 +27,7 @@ app.use(express.json())
 
 app.use('/api/toy', toyRoutes)
 app.use('/api/auth', authRoutes)
+app.use('/api/review', reviewRoutes)
 
 
 const PORT = process.env.PORT || 3030
