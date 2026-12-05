@@ -59,3 +59,15 @@
 4.12.2026, 20:20:27 - INFO - User login:  | {"_id":"6b0efa89a829a45577eed843","username":"Roey","fullname":"Roey","isAdmin":false} 
 4.12.2026, 20:21:10 - DEBUG - auth.service - login with username: Roey 
 4.12.2026, 20:21:10 - INFO - User login:  | {"_id":"6b0efa89a829a45577eed843","username":"Roey","fullname":"Roey","isAdmin":false} 
+5.12.2026, 21:38:47 - ERROR - Failed to get Mongo collection | MongoParseError: Password contains unescaped characters 
+5.12.2026, 21:38:47 - ERROR - Cannot Connect to DB | MongoParseError: Password contains unescaped characters 
+5.12.2026, 21:38:47 - ERROR - cannot find toys | MongoParseError: Password contains unescaped characters 
+5.12.2026, 21:38:47 - ERROR - cant get Toys | MongoParseError: Password contains unescaped characters 
+5.12.2026, 21:38:51 - ERROR - Cannot Connect to DB | MongoParseError: Password contains unescaped characters 
+5.12.2026, 21:38:51 - ERROR - cannot find toys | MongoParseError: Password contains unescaped characters 
+5.12.2026, 21:38:51 - ERROR - Failed to get Mongo collection | MongoParseError: Password contains unescaped characters 
+5.12.2026, 21:38:51 - ERROR - cant get Toys | MongoParseError: Password contains unescaped characters 
+5.12.2026, 21:41:28 - ERROR - Cannot Connect to DB | MongoParseError: Password contains unescaped characters 
+5.12.2026, 21:41:28 - ERROR - cant get Toys | MongoParseError: Password contains unescaped characters 
+5.12.2026, 21:41:28 - ERROR - Failed to get Mongo collection | MongoParseError: Password contains unescaped characters 
+5.12.2026, 21:41:28 - ERROR - cannot find toys | MongoParseError: Password contains unescaped characters 

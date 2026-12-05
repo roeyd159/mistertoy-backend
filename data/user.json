@@ -1,0 +1,18 @@
+[{
+  "_id": {
+    "$oid": "6b0eeedb5b5f48a17391f283"
+  },
+  "username": "admin",
+  "password": "$2b$10$UyytpM4v9mA/4MHcmfL2FeQkfRsDabw3jFWY5lpAGRgHIciLnIIzK",
+  "fullname": "Admin User",
+  "isAdmin": true
+},
+{
+  "_id": {
+    "$oid": "6b0efa89a829a45577eed843"
+  },
+  "username": "Roey",
+  "password": "$2b$10$4o7X.h0.ei7tVjKYLDziAu7S5LTbU4yPQpjRb4x7K9rWhGUMiS7AO",
+  "fullname": "Roey",
+  "isAdmin": false
+}]
