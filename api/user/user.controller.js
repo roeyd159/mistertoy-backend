@@ -25,23 +25,23 @@ export async function getUsers(req, res) {
     }
 }
 
-export async function deleteUser(req, res) {
-    try {
-        await userService.remove(req.params.id)
-        res.send({ msg: 'Deleted successfully' })
-    } catch (err) {
-        logger.error('Failed to delete user', err)
-        res.status(500).send({ err: 'Failed to delete user' })
-    }
-}
+// export async function deleteUser(req, res) {
+//     try {
+//         await userService.remove(req.params.id)
+//         res.send({ msg: 'Deleted successfully' })
+//     } catch (err) {
+//         logger.error('Failed to delete user', err)
+//         res.status(500).send({ err: 'Failed to delete user' })
+//     }
+// }
 
-export async function updateUser(req, res) {
-    try {
-        const user = req.body
-        const savedUser = await userService.update(user)
-        res.send(savedUser)
-    } catch (err) {
-        logger.error('Failed to update user', err)
-        res.status(500).send({ err: 'Failed to update user' })
-    }
-}
+// export async function updateUser(req, res) {
+//     try {
+//         const user = req.body
+//         const savedUser = await userService.update(user)
+//         res.send(savedUser)
+//     } catch (err) {
+//         logger.error('Failed to update user', err)
+//         res.status(500).send({ err: 'Failed to update user' })
+//     }
+// }

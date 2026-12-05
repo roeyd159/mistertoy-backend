@@ -7,9 +7,6 @@ export const userService = {
 	query,
 	getById,
 	getByUsername,
-	remove,
-	update,
-	add,
 }
 
 async function query() {
@@ -55,55 +52,55 @@ async function getByUsername(username) {
 	}
 }
 
-async function remove(userId) {
-	try {
-		const collection = await dbService.getCollection('user')
-		await collection.deleteOne({ _id: ObjectId.createFromHexString(userId) })
-	} catch (err) {
-		logger.error(`cannot remove user ${userId}`, err)
-		throw err
-	}
-}
+// async function remove(userId) {
+// 	try {
+// 		const collection = await dbService.getCollection('user')
+// 		await collection.deleteOne({ _id: ObjectId.createFromHexString(userId) })
+// 	} catch (err) {
+// 		logger.error(`cannot remove user ${userId}`, err)
+// 		throw err
+// 	}
+// }
 
-async function update(user) {
-	try {
-		// peek only updatable fields!
-		const userToSave = {
-			_id: ObjectId.createFromHexString(user._id),
-			username: user.username,
-			fullname: user.fullname,
-		}
-		const collection = await dbService.getCollection('user')
-		await collection.updateOne({ _id: userToSave._id }, { $set: userToSave })
-		return userToSave
-	} catch (err) {
-		logger.error(`cannot update user ${user._id}`, err)
-		throw err
-	}
-}
+// async function update(user) {
+// 	try {
+// 		// peek only updatable fields!
+// 		const userToSave = {
+// 			_id: ObjectId.createFromHexString(user._id),
+// 			username: user.username,
+// 			fullname: user.fullname,
+// 		}
+// 		const collection = await dbService.getCollection('user')
+// 		await collection.updateOne({ _id: userToSave._id }, { $set: userToSave })
+// 		return userToSave
+// 	} catch (err) {
+// 		logger.error(`cannot update user ${user._id}`, err)
+// 		throw err
+// 	}
+// }
 
-async function add(user) {
-	try {
-		// Validate that there are no such user:
-		const existUser = await getByUsername(user.username)
-		if (existUser) throw new Error('Username taken')
+// async function add(user) {
+// 	try {
+// 		// Validate that there are no such user:
+// 		const existUser = await getByUsername(user.username)
+// 		if (existUser) throw new Error('Username taken')
 
-		// peek only updatable fields!
-		const userToAdd = {
-			username: user.username,
-			password: user.password,
-			fullname: user.fullname,
-			isAdmin: false
-		}
-		const collection = await dbService.getCollection('user')
-		await collection.insertOne(userToAdd)
-		delete userToAdd.password
-		return userToAdd
-	} catch (err) {
-		logger.error('cannot insert user', err)
-		throw err
-	}
-}
+// 		// peek only updatable fields!
+// 		const userToAdd = {
+// 			username: user.username,
+// 			password: user.password,
+// 			fullname: user.fullname,
+// 			isAdmin: false
+// 		}
+// 		const collection = await dbService.getCollection('user')
+// 		await collection.insertOne(userToAdd)
+// 		delete userToAdd.password
+// 		return userToAdd
+// 	} catch (err) {
+// 		logger.error('cannot insert user', err)
+// 		throw err
+// 	}
+// }
 
 // function _buildCriteria(filterBy) {
 // 	const criteria = {}
